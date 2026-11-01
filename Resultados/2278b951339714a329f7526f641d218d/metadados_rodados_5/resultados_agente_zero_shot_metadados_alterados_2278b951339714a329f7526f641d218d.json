@@ -1,0 +1,3612 @@
+{
+    "agente_1": [
+        {
+            "image_id": "1JaDxH20E--xz3pZHkOfwMM6SnJo78uG7",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Walls with no paint",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "19556vCmGSZbwGnjJGJCCc2ZQwXPrHiZ8",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Dark clouds loom over golf course",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1khwH1VLqIsv2bR-fUnFPK7YgPJm0s4mX",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Graffiti on a barrel",
+            "perceptions_genai": "Graffiti"
+        },
+        {
+            "image_id": "163ihWL-5Hi1P_eV1VyYfS_MmxSuh46Qu",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Mushrooms growing in leaf litter",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "14YarRgeJW-JuI0ekia31EOViqI2yE1G0",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Protest demonstration",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1zs_8ZhkLleFEW9e3EhuZ92QAGJxseZm8",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "An old ruin in a field",
+            "perceptions_genai": "Introspective"
+        },
+        {
+            "image_id": "1WhYpHWKIQmSeuk4mgbHbGtOF8T_Gj__3",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Sunset in a city",
+            "perceptions_genai": "Colors"
+        },
+        {
+            "image_id": "1XYVnFk_Bif6gyuhW5xaljrQEcVqsuPsf",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Old wooden bench in dirt against brick wall",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1AWJOk6MkTAwSawq75_9mBmE-Zr0tGd-x",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Snow falling in the yard",
+            "perceptions_genai": "Negative"
+        },
+        {
+            "image_id": "1RgEcbvEl6dSErQoD2XqM4yev1s4TQwrC",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Utility pole with many wires and cameras",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1fxm4S1p6lYoYYlrbWCny0fWRnOs3QUOE",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "The grass looks overgrown and unkempt",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "16DZ-Br14x9Sc_cta7TR2Bk4R0FGsXa76",
+            "tentativa": 1,
+            "sentiment_number_genai": 2,
+            "sentiment_genai": "Positive",
+            "comments_genai": "Abandoned boat in the swamp",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "12G0lWshfdmPvHwxtyG1lb0e-JJHvVhfA",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "This is a mural on the side of a building",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1C1kmMA60hHWPBfZTIadGsNU3uU8094_h",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "This image is neutral",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1QajqoYVZsfBo8Bqz3PABDZ_3g8zzlitq",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Two story house",
+            "perceptions_genai": "Art/Architecture"
+        },
+        {
+            "image_id": "1I6RZ0odGMb0KgwpV4kIxD08L6Lu9Q3KL",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Empty concrete pool area",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1x3FCrNMGaNytGq0hBBlEOVVCTR2IJ0Ww",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Stormy sky over a colorful neighborhood",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1pJ4yGYbISloYVn8N91LrNOOl4MWbdvDS",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Duck relaxing near water",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "178u2Dl7xrfuYn_9Z_4FOPr4daR2_9VAj",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "The statue of a dog wearing a scuba suit looking out the window",
+            "perceptions_genai": "Negative"
+        },
+        {
+            "image_id": "17S7cBjU-L7dT8ETPZS0W5AfJ21fQ30IM",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Sad, empty, gloomy",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1ERcmvU6CcNsF8Uy6O-9ToosiJ52iidjR",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Empty courtyard with modern buildings",
+            "perceptions_genai": "Lack of colors"
+        },
+        {
+            "image_id": "1I3ZMSD6cDrySR5FQNwqRJNjnsFUCUHvt",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Pink blooming trees in a park",
+            "perceptions_genai": "Celebration"
+        },
+        {
+            "image_id": "1K2RdDBXIGDH0N8PDk8_f2irfx5eVUYBG",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Creepy old bridge",
+            "perceptions_genai": "Negative"
+        },
+        {
+            "image_id": "1UXp6VgwHfDtwhQYl8GrgB82nbYlBtL7B",
+            "tentativa": 2,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Several people waiting for something",
+            "perceptions_genai": "Confusion"
+        },
+        {
+            "image_id": "1ijXLFVUpmqbBhlACprg0b9NpEoznSMxM",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Lack of colors",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1kjTzFXRsifD9m55paMGQbQHnm8OTKvrb",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Empty and dilapidated",
+            "perceptions_genai": "Negative"
+        },
+        {
+            "image_id": "1RL3a1P0MAEe7b91QhSX-L6oBRP76YNZm",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Litter on the sidewalk",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "12_J7UEaMgSUUyFQMxWiee-HbCmIiLCfc",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Dark, lonely pier",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "1s3UN0YUbJZX5JBYhEu9_QGB-JnlIWZUU",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Slow river flow in a canal",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1n-MV59nyyw3uHDAwo3nrupmJ6gTXX1de",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Litter-filled city alley with dilapidated vehicles",
+            "perceptions_genai": "Introspective"
+        },
+        {
+            "image_id": "1qVrRH0fI6pUvuvBrgRXixLqarYgPKakX",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Vandalized wall with graffiti",
+            "perceptions_genai": "Graffiti"
+        },
+        {
+            "image_id": "1hWxrKbIyX3uqQ16vqC68YHHc92bpAfLq",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Settlements at the foot of mountains",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1BNYAPWqDmZoasACkhHfgHPC4lO0iOyr3",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Skyline at sunset",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1sFD9Xkvdsi-a5eoJKeppqd-SJGd9nyBy",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Beautiful garden with colorful tulips",
+            "perceptions_genai": "Celebration"
+        },
+        {
+            "image_id": "1FB-FdhHn5at3LOsN8xEc0uVvNuW9edyu",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Sunset with no distinct emotion",
+            "perceptions_genai": "Introspective"
+        },
+        {
+            "image_id": "1XjKkqXtzSvTcVDcsXcAV9XIXR4KIn0rm",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Broken building with no roof",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1_ir74qDGPb2G23bFhpJgL6Sbg_1jL103",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Empty train station",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "11Y6NRm75y9IWu7VK6iCVfKpmkA05Tn31",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Construction worker in yellow vehicle",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1vUjhE5GDbzNT3ZMiAESMYCKe9DkhBXyg",
+            "tentativa": 1,
+            "sentiment_number_genai": 2,
+            "sentiment_genai": "Positive",
+            "comments_genai": "Scenic countryside, quiet landscape",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1-_ZBw8ef4DHEApr-2L1p9NpygDsDmxlo",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Dark empty building with no people",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "1xBnJpQBEJhIlJxkLL02kMz5KOvjkFewC",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Moss covered rocks in a forest clearing",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1rSTqWW3-aIqnaE2jwS_lWXzgZp9r0ria",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Yellow train on tracks",
+            "perceptions_genai": "Accident"
+        },
+        {
+            "image_id": "1ETx7FLTw9BNbbtrvNN9TwkbLzFP7KJRD",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "The damaged bridge",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1tE7V5Ykzzd10f2PuZu3KO8utcgIXN2-W",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "A modern building with a reflective surface near water",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "16xAziOixO_RV33SZ1DuOWXpQTqCZ1u4t",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Dumpster filled with old electronics",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "13sAHwIFiVruh1sTJWVnDkcjhnp16323z",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Spring blossom on tree branch",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1ZB3puNtXZIBksomyTmJ9I83DxymkiAER",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Springtime tree with white blossoms against blue sky",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1Goj0TG6hT8GVExnaaHAQxcQQOMTs3NY0",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "The tree is brown and red. It has bark missing.",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1cvuZfQAgMhMcbjzOKcfjNxpCi1Bv7fuN",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Empty train station",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1JiLGJLFH8nj9FW8xUwfpvVctRB4xjkNf",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Still water surface with a wet leaf",
+            "perceptions_genai": "Introspective"
+        },
+        {
+            "image_id": "1RI_ypC7NJy7nwJS2NlfKkUTwCljg8Zfm",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Empty building with no maintenance",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "1HgoqgDkKPjbMc0QPTpgMTJv-p6zC6STf",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Cloudy day",
+            "perceptions_genai": "Bad weather"
+        },
+        {
+            "image_id": "1J_N1JCBIq_-8hpUtma6HBEjzj-NJpsSW",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Parking lot in shadow.",
+            "perceptions_genai": "Low resolution/quality"
+        },
+        {
+            "image_id": "10tcMVDBLvjEDzHff97j7sdwOe-7Zw7sX",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Tall buildings in the city skyline.",
+            "perceptions_genai": "Art/Architecture"
+        },
+        {
+            "image_id": "1A3nRdsSbHVpr4c8aAef-oRVTxPccN0X3",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Large city street with tall buildings and urban structures.",
+            "perceptions_genai": "Art/Architecture"
+        },
+        {
+            "image_id": "1xfY4EPMHD_NdSKNsBk4T2FIKweIXfXpb",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Dense urban street with tall buildings",
+            "perceptions_genai": "Accident"
+        },
+        {
+            "image_id": "1T0LOhT1WTyAJtqh0ipZbSGUUs2jopgd0",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "A dull day with trees",
+            "perceptions_genai": "Introspective"
+        },
+        {
+            "image_id": "1ICC1Ps-j4RjhbQV20Af8twwPFbG50d7s",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Worn out brick building",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "10Nqyg19H0ek0CITPWUpIrv_aAvPPfFp1",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Dilapidated red brick building with broken windows and graffiti",
+            "perceptions_genai": "Graffiti"
+        },
+        {
+            "image_id": "1c_X9TRmUVpcomIW0TlP9hhKLGVBTSG-1",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Street scene with trees and mountain in distance",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1fI8lQ9R6hKUv_Yqivteoy8Qm6OwnDzpT",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Empty hallway with utility cart",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1Fim-7HONhrdEjgV9ZNZZ0ExM2-QrU9Qf",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Dark alleyway with bikes, trash, and people",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1Q06gBiVPUbVvMD-5v5Cc02crG-HFcTCL",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Tunnel opening to the city.",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1-7owmGdDJGsMmktKHlOgG1xFMmJNbkVR",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Frozen vehicle covered in ice",
+            "perceptions_genai": "Accident"
+        },
+        {
+            "image_id": "1dQgFLDnqHZO9Y6KsagmECVCuBQcAxMiS",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "The tree is bare and without leaves",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1-oSEt4ismP4XnWoMb4hBX6yk1RZPcV6S",
+            "tentativa": 1,
+            "sentiment_number_genai": 2,
+            "sentiment_genai": "Positive",
+            "comments_genai": "Sunset over city skyline",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1e4Nyqtf-kU4S-2iQ_R7fIaaWTGfq7dfT",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Unfinished backyard construction.",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "15HyqlvfPxigwqMeyEKnHLigik8bfF_y3",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Lack of maintenance",
+            "perceptions_genai": "Graffiti"
+        },
+        {
+            "image_id": "1hbnMeMncR7tITw3p13ze5gNXa0sLvb5B",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "People riding bikes in a row",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "1T54oD-sXwJ3rqsxbziH2chfwtJYfSRi6",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "A long, clear road",
+            "perceptions_genai": "Landscape/Scenery"
+        },
+        {
+            "image_id": "1QapaLpkhYu23cvIIHjtRZ_HA-PPaffL8",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Spring tree with new buds",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1x0aFvjtNWP526Ijy-yVs5Gy1IZNJrDmC",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Abandoned and dilapidated wall with no vegetation",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1hyThbol-SV26Aot8nZRcbEBzmEYfVK9l",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Beautiful outdoor wedding setting",
+            "perceptions_genai": "Celebration"
+        },
+        {
+            "image_id": "11kW7VvW4WmAbfS_MXA2iVP3i59UE1xW8",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Old stone walls of a building",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1NMLAedIJzxF5Kw1QoIHmUZhUhVrCmmND",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Someone dressed as Darth Vader on a suburban lawn",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1s5dfi8R_4N4ELN6gajLe77A42nRPyMT9",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Construction site with high rise building and equipment",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1nJZk93VDsj9W2YGQsO5zA9WE0Y9AmC0J",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Dilapidated beach scene",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "17nHEkkK7YCFh6v4TabFDygXwQ_IoPEzI",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Empty city street during daytime",
+            "perceptions_genai": "Meaningless"
+        },
+        {
+            "image_id": "1IYsm-rULIKG9JwuJ5oGi7prvdS8m633f",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "A pathway lined with cherry blossom trees",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1DOXSElUbI4Q4Yh2p6sMcHL8nIf3Y9p8M",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Dark and gloomy atmosphere",
+            "perceptions_genai": "Bad weather"
+        },
+        {
+            "image_id": "1gyrUieo0xa98btYdRWsrIVGANuktFcd-",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Shadows on building",
+            "perceptions_genai": "Leisure/Fun/Rest"
+        },
+        {
+            "image_id": "1ui300aAZ8KDA637EydTt-3QvtF-nGRXn",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "The image is neutral.",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "16vl0AoFxd1h-yxISBxiEBwDJWeSSdKKd",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Station construction underway",
+            "perceptions_genai": "Lack of colors"
+        },
+        {
+            "image_id": "1EIBAg1tH8c8kbr6mYtVjognL9lKzzacI",
+            "tentativa": 1,
+            "sentiment_number_genai": 2,
+            "sentiment_genai": "Positive",
+            "comments_genai": "Close-up of tree bark",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1ni7s-bl-hHvMOisd239m1LvmiSPSdLp_",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Debris/Destruction",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "1kd3dePkymER-rnYiXVBhMl4Y_sGCPu5z",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Empty street in daytime",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1aEqRTqX9pwRbnZbQzuTlXMSXbIVUp7Ux",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Dull daytime sky",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1F--R-088-7SxK22XSgWDxLrCtwgjPqKt",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "A wind farm under a clear blue sky",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1yIX5Ib0Ms10wetLwBLxVfdItlEeLZduy",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Debris/Destruction",
+            "perceptions_genai": "Graffiti"
+        },
+        {
+            "image_id": "1Qz2Ka5ne-ykFEmfoSVLV8pGOZ1EidZeX",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Autumn cabin",
+            "perceptions_genai": "Leisure/Fun/Rest"
+        }
+    ],
+    "agente_2": [
+        {
+            "image_id": "1JaDxH20E--xz3pZHkOfwMM6SnJo78uG7",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "The room is old and decrepit",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "19556vCmGSZbwGnjJGJCCc2ZQwXPrHiZ8",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Dark sky over golf course",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1khwH1VLqIsv2bR-fUnFPK7YgPJm0s4mX",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Painted tank on side of house",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "163ihWL-5Hi1P_eV1VyYfS_MmxSuh46Qu",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Dark and damp woods with moss",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "14YarRgeJW-JuI0ekia31EOViqI2yE1G0",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Group of people walking together in the street.",
+            "perceptions_genai": "Celebration"
+        },
+        {
+            "image_id": "1zs_8ZhkLleFEW9e3EhuZ92QAGJxseZm8",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Rocky hill with vegetation and sunlight",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1WhYpHWKIQmSeuk4mgbHbGtOF8T_Gj__3",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Sunset over city skyline",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1XYVnFk_Bif6gyuhW5xaljrQEcVqsuPsf",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Old wooden bench with rust",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "1AWJOk6MkTAwSawq75_9mBmE-Zr0tGd-x",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Snow on roof",
+            "perceptions_genai": "Bad weather"
+        },
+        {
+            "image_id": "1RgEcbvEl6dSErQoD2XqM4yev1s4TQwrC",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Power line electrical box with camera",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1fxm4S1p6lYoYYlrbWCny0fWRnOs3QUOE",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Lawn is well maintained and trimmed",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "16DZ-Br14x9Sc_cta7TR2Bk4R0FGsXa76",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Old boat in the water",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "12G0lWshfdmPvHwxtyG1lb0e-JJHvVhfA",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Colorful cartoon murals on brick wall",
+            "perceptions_genai": "Art/Architecture"
+        },
+        {
+            "image_id": "1C1kmMA60hHWPBfZTIadGsNU3uU8094_h",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Bee on a stump",
+            "perceptions_genai": "Animals"
+        },
+        {
+            "image_id": "1QajqoYVZsfBo8Bqz3PABDZ_3g8zzlitq",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "This is an everyday image.",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1I6RZ0odGMb0KgwpV4kIxD08L6Lu9Q3KL",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "An empty swimming pool",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1x3FCrNMGaNytGq0hBBlEOVVCTR2IJ0Ww",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Clouds over city skyline",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1pJ4yGYbISloYVn8N91LrNOOl4MWbdvDS",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Duck enjoying waterfront environment",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "178u2Dl7xrfuYn_9Z_4FOPr4daR2_9VAj",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Dilapidated building with no maintenance",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "17S7cBjU-L7dT8ETPZS0W5AfJ21fQ30IM",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "A typical day in a bustling city",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1ERcmvU6CcNsF8Uy6O-9ToosiJ52iidjR",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "The building has some damage and debris on it.",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1I3ZMSD6cDrySR5FQNwqRJNjnsFUCUHvt",
+            "tentativa": 1,
+            "sentiment_number_genai": 2,
+            "sentiment_genai": "Positive",
+            "comments_genai": "Beautiful blossoming trees",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1K2RdDBXIGDH0N8PDk8_f2irfx5eVUYBG",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Sad or somber scene with cross and bridge",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1UXp6VgwHfDtwhQYl8GrgB82nbYlBtL7B",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Dimly lit hallway at night with reflections of lights",
+            "perceptions_genai": "Negative"
+        },
+        {
+            "image_id": "1ijXLFVUpmqbBhlACprg0b9NpEoznSMxM",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Mars surface with craters and rocks",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1kjTzFXRsifD9m55paMGQbQHnm8OTKvrb",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "The image shows a desert-like environment with a simple building and no apparent positive or negative elements.",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "1RL3a1P0MAEe7b91QhSX-L6oBRP76YNZm",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Sad looking concrete surface with a stain on it",
+            "perceptions_genai": "Graffiti"
+        },
+        {
+            "image_id": "12_J7UEaMgSUUyFQMxWiee-HbCmIiLCfc",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Beautiful sunset over the pier",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1s3UN0YUbJZX5JBYhEu9_QGB-JnlIWZUU",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Rushing stream water flowing with force",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1n-MV59nyyw3uHDAwo3nrupmJ6gTXX1de",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Parked vehicles in a lot",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1qVrRH0fI6pUvuvBrgRXixLqarYgPKakX",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "A colorful wall mural",
+            "perceptions_genai": "Art/Architecture"
+        },
+        {
+            "image_id": "1hWxrKbIyX3uqQ16vqC68YHHc92bpAfLq",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Dilapidated buildings by a river",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1BNYAPWqDmZoasACkhHfgHPC4lO0iOyr3",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Cloudy sky over buildings",
+            "perceptions_genai": "Introspective"
+        },
+        {
+            "image_id": "1sFD9Xkvdsi-a5eoJKeppqd-SJGd9nyBy",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Rows of tulips in front of brick building under blue sky",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1FB-FdhHn5at3LOsN8xEc0uVvNuW9edyu",
+            "tentativa": 1,
+            "sentiment_number_genai": 2,
+            "sentiment_genai": "Positive",
+            "comments_genai": "Sunset on a hill with grass and trees",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1XjKkqXtzSvTcVDcsXcAV9XIXR4KIn0rm",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Old brick building with wooden doors",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1_ir74qDGPb2G23bFhpJgL6Sbg_1jL103",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Empty subway platform at night",
+            "perceptions_genai": "Introspective"
+        },
+        {
+            "image_id": "11Y6NRm75y9IWu7VK6iCVfKpmkA05Tn31",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Yellow excavator on gravel with person sitting in it",
+            "perceptions_genai": "Introspective"
+        },
+        {
+            "image_id": "1vUjhE5GDbzNT3ZMiAESMYCKe9DkhBXyg",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "A calm rural scene",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1-_ZBw8ef4DHEApr-2L1p9NpygDsDmxlo",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Dark street with no people",
+            "perceptions_genai": "Negative (accident)"
+        },
+        {
+            "image_id": "1xBnJpQBEJhIlJxkLL02kMz5KOvjkFewC",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Moss on the rocks indicates life and growth.",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1rSTqWW3-aIqnaE2jwS_lWXzgZp9r0ria",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Yellow train traveling on tracks",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1ETx7FLTw9BNbbtrvNN9TwkbLzFP7KJRD",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Dams with power lines",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1tE7V5Ykzzd10f2PuZu3KO8utcgIXN2-W",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Futuristic building by the river",
+            "perceptions_genai": "Modern architecture"
+        },
+        {
+            "image_id": "16xAziOixO_RV33SZ1DuOWXpQTqCZ1u4t",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Dumpster full of old electronics",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "13sAHwIFiVruh1sTJWVnDkcjhnp16323z",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Spring bloom on tree",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1ZB3puNtXZIBksomyTmJ9I83DxymkiAER",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Green tree with small white flowers",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1Goj0TG6hT8GVExnaaHAQxcQQOMTs3NY0",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "This is an everyday image",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1cvuZfQAgMhMcbjzOKcfjNxpCi1Bv7fuN",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Vacant train station",
+            "perceptions_genai": "Negative"
+        },
+        {
+            "image_id": "1JiLGJLFH8nj9FW8xUwfpvVctRB4xjkNf",
+            "tentativa": 1,
+            "sentiment_number_genai": 2,
+            "sentiment_genai": "Positive",
+            "comments_genai": "Raindrops on a leaf",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1RI_ypC7NJy7nwJS2NlfKkUTwCljg8Zfm",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Apartment building with balconies",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1HgoqgDkKPjbMc0QPTpgMTJv-p6zC6STf",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Cityscape from above",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1J_N1JCBIq_-8hpUtma6HBEjzj-NJpsSW",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Low resolution image of a cloudy sky at sunset over parking lot",
+            "perceptions_genai": "Low resolution/quality"
+        },
+        {
+            "image_id": "10tcMVDBLvjEDzHff97j7sdwOe-7Zw7sX",
+            "tentativa": 1,
+            "sentiment_number_genai": 2,
+            "sentiment_genai": "Positive",
+            "comments_genai": "City with tall buildings",
+            "perceptions_genai": "Art/Architecture"
+        },
+        {
+            "image_id": "1A3nRdsSbHVpr4c8aAef-oRVTxPccN0X3",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Cloudy and overcast sky in the city",
+            "perceptions_genai": "Introspective"
+        },
+        {
+            "image_id": "1xfY4EPMHD_NdSKNsBk4T2FIKweIXfXpb",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "City street scene",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1T0LOhT1WTyAJtqh0ipZbSGUUs2jopgd0",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Late afternoon walkway through cherry blossoms",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1ICC1Ps-j4RjhbQV20Af8twwPFbG50d7s",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Old abandoned brick building with boarded-up windows and a smokestack",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "10Nqyg19H0ek0CITPWUpIrv_aAvPPfFp1",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "A brick building with air conditioning units and grafitti.",
+            "perceptions_genai": "Grafitti"
+        },
+        {
+            "image_id": "1c_X9TRmUVpcomIW0TlP9hhKLGVBTSG-1",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Clear day with trees in bloom",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1fI8lQ9R6hKUv_Yqivteoy8Qm6OwnDzpT",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Empty and bare hallway",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "1Fim-7HONhrdEjgV9ZNZZ0ExM2-QrU9Qf",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "People walking at a busy intersection",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1Q06gBiVPUbVvMD-5v5Cc02crG-HFcTCL",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Abandoned, overgrown tunnel entrance",
+            "perceptions_genai": "Negative"
+        },
+        {
+            "image_id": "1-7owmGdDJGsMmktKHlOgG1xFMmJNbkVR",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Parked car on street after rain",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1dQgFLDnqHZO9Y6KsagmECVCuBQcAxMiS",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Pink blossoms on trees",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1-oSEt4ismP4XnWoMb4hBX6yk1RZPcV6S",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Dark silhouettes of buildings at sunset",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1e4Nyqtf-kU4S-2iQ_R7fIaaWTGfq7dfT",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Dirty construction site",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "15HyqlvfPxigwqMeyEKnHLigik8bfF_y3",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Empty and abandoned building",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "1hbnMeMncR7tITw3p13ze5gNXa0sLvb5B",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "People on bikes in urban setting",
+            "perceptions_genai": "Leisure/Fun/Rest"
+        },
+        {
+            "image_id": "1T54oD-sXwJ3rqsxbziH2chfwtJYfSRi6",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Long straight road ahead",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1QapaLpkhYu23cvIIHjtRZ_HA-PPaffL8",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Dull and lifeless",
+            "perceptions_genai": "Lack of colors"
+        },
+        {
+            "image_id": "1x0aFvjtNWP526Ijy-yVs5Gy1IZNJrDmC",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Old red brick wall with grass in front.",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1hyThbol-SV26Aot8nZRcbEBzmEYfVK9l",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Beautiful outdoor wedding setting by water",
+            "perceptions_genai": "Celebration"
+        },
+        {
+            "image_id": "11kW7VvW4WmAbfS_MXA2iVP3i59UE1xW8",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "A street with shops and buildings",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1NMLAedIJzxF5Kw1QoIHmUZhUhVrCmmND",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Person standing by fence in black costume",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1s5dfi8R_4N4ELN6gajLe77A42nRPyMT9",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Urban construction, concrete structure, crane",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1nJZk93VDsj9W2YGQsO5zA9WE0Y9AmC0J",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Empty beach with scattered debris",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "17nHEkkK7YCFh6v4TabFDygXwQ_IoPEzI",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "City buildings in daytime",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1IYsm-rULIKG9JwuJ5oGi7prvdS8m633f",
+            "tentativa": 1,
+            "sentiment_number_genai": 2,
+            "sentiment_genai": "Positive",
+            "comments_genai": "Peaceful park path",
+            "perceptions_genai": "Leisure/Fun/Rest"
+        },
+        {
+            "image_id": "1DOXSElUbI4Q4Yh2p6sMcHL8nIf3Y9p8M",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Christmas tree decorations with lights",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1gyrUieo0xa98btYdRWsrIVGANuktFcd-",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Walkway with shadows cast on wall",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1ui300aAZ8KDA637EydTt-3QvtF-nGRXn",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "The red board is peeling.",
+            "perceptions_genai": "Graffiti"
+        },
+        {
+            "image_id": "16vl0AoFxd1h-yxISBxiEBwDJWeSSdKKd",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Untidy train station platform",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1EIBAg1tH8c8kbr6mYtVjognL9lKzzacI",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Tree has blue substance on trunk",
+            "perceptions_genai": "Graffiti"
+        },
+        {
+            "image_id": "1ni7s-bl-hHvMOisd239m1LvmiSPSdLp_",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Debris/Destruction",
+            "perceptions_genai": "Graffiti"
+        },
+        {
+            "image_id": "1kd3dePkymER-rnYiXVBhMl4Y_sGCPu5z",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Vacant buildings, overgrown with vegetation",
+            "perceptions_genai": "Negative (1,-2)"
+        },
+        {
+            "image_id": "1aEqRTqX9pwRbnZbQzuTlXMSXbIVUp7Ux",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Sunset in a suburban backyard with trees",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1F--R-088-7SxK22XSgWDxLrCtwgjPqKt",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Green wind turbines on farmland under blue sky",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1yIX5Ib0Ms10wetLwBLxVfdItlEeLZduy",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Metallic grate on a structure",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "1Qz2Ka5ne-ykFEmfoSVLV8pGOZ1EidZeX",
+            "tentativa": 1,
+            "sentiment_number_genai": 2,
+            "sentiment_genai": "Positive",
+            "comments_genai": "Autumnal cabin in woods",
+            "perceptions_genai": "Nature"
+        }
+    ],
+    "agente_3": [
+        {
+            "image_id": "1JaDxH20E--xz3pZHkOfwMM6SnJo78uG7",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Abandoned and run down interior of old brick building with exposed walls",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "19556vCmGSZbwGnjJGJCCc2ZQwXPrHiZ8",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Golf course with flags at dusk.",
+            "perceptions_genai": "Bad weather"
+        },
+        {
+            "image_id": "1khwH1VLqIsv2bR-fUnFPK7YgPJm0s4mX",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Colorful drawings on outside of trash can.",
+            "perceptions_genai": "Graffiti"
+        },
+        {
+            "image_id": "163ihWL-5Hi1P_eV1VyYfS_MmxSuh46Qu",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Many red mushrooms growing in the forest",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "14YarRgeJW-JuI0ekia31EOViqI2yE1G0",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Crowd of people protesting in the street",
+            "perceptions_genai": "Happiness/Smiles"
+        },
+        {
+            "image_id": "1zs_8ZhkLleFEW9e3EhuZ92QAGJxseZm8",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Dilapidated stone ruins with overgrowth.",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1WhYpHWKIQmSeuk4mgbHbGtOF8T_Gj__3",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Cloudy sky at sunset",
+            "perceptions_genai": "Lack of colors"
+        },
+        {
+            "image_id": "1XYVnFk_Bif6gyuhW5xaljrQEcVqsuPsf",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Abandoned, rusty bench",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1AWJOk6MkTAwSawq75_9mBmE-Zr0tGd-x",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Snowy roof, cold day",
+            "perceptions_genai": "Negative"
+        },
+        {
+            "image_id": "1RgEcbvEl6dSErQoD2XqM4yev1s4TQwrC",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Wire-cluttered pole",
+            "perceptions_genai": "Introspective"
+        },
+        {
+            "image_id": "1fxm4S1p6lYoYYlrbWCny0fWRnOs3QUOE",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Green lawn well maintained",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "16DZ-Br14x9Sc_cta7TR2Bk4R0FGsXa76",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Dilapidated boat in stagnant water",
+            "perceptions_genai": "Negative"
+        },
+        {
+            "image_id": "12G0lWshfdmPvHwxtyG1lb0e-JJHvVhfA",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Squirrel mural on brick building",
+            "perceptions_genai": "Graffiti"
+        },
+        {
+            "image_id": "1C1kmMA60hHWPBfZTIadGsNU3uU8094_h",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Bee on a tree branch",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1QajqoYVZsfBo8Bqz3PABDZ_3g8zzlitq",
+            "tentativa": 1,
+            "sentiment_number_genai": 2,
+            "sentiment_genai": "Positive",
+            "comments_genai": "Spacious and well-kept two-story house in a residential neighborhood.",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "1I6RZ0odGMb0KgwpV4kIxD08L6Lu9Q3KL",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Pool full of murky water",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1x3FCrNMGaNytGq0hBBlEOVVCTR2IJ0Ww",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Overcast sky, cityscape with buildings",
+            "perceptions_genai": "Bad weather"
+        },
+        {
+            "image_id": "1pJ4yGYbISloYVn8N91LrNOOl4MWbdvDS",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "A lone duck by the water's edge.",
+            "perceptions_genai": "Animals"
+        },
+        {
+            "image_id": "178u2Dl7xrfuYn_9Z_4FOPr4daR2_9VAj",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "This is an everyday image.",
+            "perceptions_genai": "Introspective"
+        },
+        {
+            "image_id": "17S7cBjU-L7dT8ETPZS0W5AfJ21fQ30IM",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Tall buildings line the city skyline",
+            "perceptions_genai": "Architecture"
+        },
+        {
+            "image_id": "1ERcmvU6CcNsF8Uy6O-9ToosiJ52iidjR",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "A tall building in a city at night",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1I3ZMSD6cDrySR5FQNwqRJNjnsFUCUHvt",
+            "tentativa": 1,
+            "sentiment_number_genai": 2,
+            "sentiment_genai": "Positive",
+            "comments_genai": "Tunnel of blossom trees",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1K2RdDBXIGDH0N8PDk8_f2irfx5eVUYBG",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "A steel bridge overlooking trees.",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1UXp6VgwHfDtwhQYl8GrgB82nbYlBtL7B",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Dark hallway with reflections of lights",
+            "perceptions_genai": "Negative"
+        },
+        {
+            "image_id": "1ijXLFVUpmqbBhlACprg0b9NpEoznSMxM",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Dark and rocky surface",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1kjTzFXRsifD9m55paMGQbQHnm8OTKvrb",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Beautiful architecture with vibrant colors",
+            "perceptions_genai": "Art/Architecture"
+        },
+        {
+            "image_id": "1RL3a1P0MAEe7b91QhSX-L6oBRP76YNZm",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Concrete ground with some scattered debris",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "12_J7UEaMgSUUyFQMxWiee-HbCmIiLCfc",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Shadows under the pier",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1s3UN0YUbJZX5JBYhEu9_QGB-JnlIWZUU",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "The water is choppy and the current strong",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1n-MV59nyyw3uHDAwo3nrupmJ6gTXX1de",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Scattered trash and debris",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1qVrRH0fI6pUvuvBrgRXixLqarYgPKakX",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Worn and graffitied bridge",
+            "perceptions_genai": "Graffiti"
+        },
+        {
+            "image_id": "1hWxrKbIyX3uqQ16vqC68YHHc92bpAfLq",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Apartment complex with a river in front",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1BNYAPWqDmZoasACkhHfgHPC4lO0iOyr3",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Gloomy clouds over city skyline",
+            "perceptions_genai": "Negative"
+        },
+        {
+            "image_id": "1sFD9Xkvdsi-a5eoJKeppqd-SJGd9nyBy",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "A garden with neatly arranged flowers",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1FB-FdhHn5at3LOsN8xEc0uVvNuW9edyu",
+            "tentativa": 1,
+            "sentiment_number_genai": 2,
+            "sentiment_genai": "Positive",
+            "comments_genai": "Sunset on the mountains",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1XjKkqXtzSvTcVDcsXcAV9XIXR4KIn0rm",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Facade of old brick building with weathered wood doors.",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1_ir74qDGPb2G23bFhpJgL6Sbg_1jL103",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Empty subway station",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "11Y6NRm75y9IWu7VK6iCVfKpmkA05Tn31",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "No clear sentiment is conveyed",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1vUjhE5GDbzNT3ZMiAESMYCKe9DkhBXyg",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Peaceful countryside scene",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1-_ZBw8ef4DHEApr-2L1p9NpygDsDmxlo",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Lamp on the sidewalk at night",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1xBnJpQBEJhIlJxkLL02kMz5KOvjkFewC",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Rocky outcropping with green moss and grass",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1rSTqWW3-aIqnaE2jwS_lWXzgZp9r0ria",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "The train is yellow and long.",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1ETx7FLTw9BNbbtrvNN9TwkbLzFP7KJRD",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "A dam in a rural area",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1tE7V5Ykzzd10f2PuZu3KO8utcgIXN2-W",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "The building appears damaged.",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "16xAziOixO_RV33SZ1DuOWXpQTqCZ1u4t",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Tons of discarded electronic waste",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "13sAHwIFiVruh1sTJWVnDkcjhnp16323z",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Simplicity of spring bloom",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1ZB3puNtXZIBksomyTmJ9I83DxymkiAER",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Sunny day with green leaves on branches",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1Goj0TG6hT8GVExnaaHAQxcQQOMTs3NY0",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Textured bark of a birch tree with lichens growing on it.",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1cvuZfQAgMhMcbjzOKcfjNxpCi1Bv7fuN",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Trains at the station",
+            "perceptions_genai": "Leisure/Fun/Rest"
+        },
+        {
+            "image_id": "1JiLGJLFH8nj9FW8xUwfpvVctRB4xjkNf",
+            "tentativa": 1,
+            "sentiment_number_genai": 2,
+            "sentiment_genai": "Positive",
+            "comments_genai": "Leaf in water droplets",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1RI_ypC7NJy7nwJS2NlfKkUTwCljg8Zfm",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Mirrored building reflection",
+            "perceptions_genai": "Art/Architecture"
+        },
+        {
+            "image_id": "1HgoqgDkKPjbMc0QPTpgMTJv-p6zC6STf",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Aerial view of city with body of water",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1J_N1JCBIq_-8hpUtma6HBEjzj-NJpsSW",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "The sky is dark and cloudy",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "10tcMVDBLvjEDzHff97j7sdwOe-7Zw7sX",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Very tall buildings",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1A3nRdsSbHVpr4c8aAef-oRVTxPccN0X3",
+            "tentativa": 1,
+            "sentiment_number_genai": 2,
+            "sentiment_genai": "Positive",
+            "comments_genai": "Overcast day with city traffic",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1xfY4EPMHD_NdSKNsBk4T2FIKweIXfXpb",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Cars parked on the side of a city street",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1T0LOhT1WTyAJtqh0ipZbSGUUs2jopgd0",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "The photo shows a beautiful path with cherry blossom trees in bloom.",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1ICC1Ps-j4RjhbQV20Af8twwPFbG50d7s",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "The building appears old and abandoned",
+            "perceptions_genai": "Introspective"
+        },
+        {
+            "image_id": "10Nqyg19H0ek0CITPWUpIrv_aAvPPfFp1",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "A dilapidated building with no windows",
+            "perceptions_genai": "Meaningless"
+        },
+        {
+            "image_id": "1c_X9TRmUVpcomIW0TlP9hhKLGVBTSG-1",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "A road by the river with bare trees",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1fI8lQ9R6hKUv_Yqivteoy8Qm6OwnDzpT",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Empty hallway",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "1Fim-7HONhrdEjgV9ZNZZ0ExM2-QrU9Qf",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Negative image of cityscape",
+            "perceptions_genai": "Graffiti"
+        },
+        {
+            "image_id": "1Q06gBiVPUbVvMD-5v5Cc02crG-HFcTCL",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "The image shows a dark and uninviting scene with old brickwork.",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1-7owmGdDJGsMmktKHlOgG1xFMmJNbkVR",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Car covered in frost and ice",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1dQgFLDnqHZO9Y6KsagmECVCuBQcAxMiS",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Vibrant spring scene with blooming trees",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1-oSEt4ismP4XnWoMb4hBX6yk1RZPcV6S",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "The sun is setting over the city.",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1e4Nyqtf-kU4S-2iQ_R7fIaaWTGfq7dfT",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Dirt being turned with shovel",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "15HyqlvfPxigwqMeyEKnHLigik8bfF_y3",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "The image has a positive sentiment",
+            "perceptions_genai": "Happiness/Smiles"
+        },
+        {
+            "image_id": "1hbnMeMncR7tITw3p13ze5gNXa0sLvb5B",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "People riding bicycles on a street.",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1T54oD-sXwJ3rqsxbziH2chfwtJYfSRi6",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Empty highway with trees and buildings in the distance",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1QapaLpkhYu23cvIIHjtRZ_HA-PPaffL8",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Sprouts growing on bare tree in front of red barn",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1x0aFvjtNWP526Ijy-yVs5Gy1IZNJrDmC",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Abandoned and weathering",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1hyThbol-SV26Aot8nZRcbEBzmEYfVK9l",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "The arbor is empty with no bride or groom",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "11kW7VvW4WmAbfS_MXA2iVP3i59UE1xW8",
+            "tentativa": 1,
+            "sentiment_number_genai": 2,
+            "sentiment_genai": "Positive",
+            "comments_genai": "Narrow alley with stone buildings and trees",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1NMLAedIJzxF5Kw1QoIHmUZhUhVrCmmND",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Dark character, dark background",
+            "perceptions_genai": "Negative"
+        },
+        {
+            "image_id": "1s5dfi8R_4N4ELN6gajLe77A42nRPyMT9",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Debris/Destruction",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1nJZk93VDsj9W2YGQsO5zA9WE0Y9AmC0J",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Beach area devoid of people",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "17nHEkkK7YCFh6v4TabFDygXwQ_IoPEzI",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Urban area with dense buildings and infrastructure",
+            "perceptions_genai": "Negative"
+        },
+        {
+            "image_id": "1IYsm-rULIKG9JwuJ5oGi7prvdS8m633f",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Springtime park with blooming cherry blossoms.",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1DOXSElUbI4Q4Yh2p6sMcHL8nIf3Y9p8M",
+            "tentativa": 1,
+            "sentiment_number_genai": 2,
+            "sentiment_genai": "Positive",
+            "comments_genai": "Christmas tree in darkness",
+            "perceptions_genai": "Night Lights"
+        },
+        {
+            "image_id": "1gyrUieo0xa98btYdRWsrIVGANuktFcd-",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Stark white wall with shadows of palm trees.",
+            "perceptions_genai": "Introspective"
+        },
+        {
+            "image_id": "1ui300aAZ8KDA637EydTt-3QvtF-nGRXn",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Art/Architecture",
+            "perceptions_genai": "Happiness/Smiles"
+        },
+        {
+            "image_id": "16vl0AoFxd1h-yxISBxiEBwDJWeSSdKKd",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Rusty train tracks",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1EIBAg1tH8c8kbr6mYtVjognL9lKzzacI",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Blue mark on the tree bark",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1ni7s-bl-hHvMOisd239m1LvmiSPSdLp_",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Pile of junk and debris",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1kd3dePkymER-rnYiXVBhMl4Y_sGCPu5z",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "The houses look abandoned.",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1aEqRTqX9pwRbnZbQzuTlXMSXbIVUp7Ux",
+            "tentativa": 1,
+            "sentiment_number_genai": 2,
+            "sentiment_genai": "Positive",
+            "comments_genai": "Tranquil evening sunset",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1F--R-088-7SxK22XSgWDxLrCtwgjPqKt",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Large wind turbines on horizon in field",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1yIX5Ib0Ms10wetLwBLxVfdItlEeLZduy",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Garbage in the grate",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1Qz2Ka5ne-ykFEmfoSVLV8pGOZ1EidZeX",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Autumn cabin by forest",
+            "perceptions_genai": "Nature"
+        }
+    ],
+    "agente_4": [
+        {
+            "image_id": "1JaDxH20E--xz3pZHkOfwMM6SnJo78uG7",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Vacant building with missing wall and floor",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "19556vCmGSZbwGnjJGJCCc2ZQwXPrHiZ8",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Dark and overcast",
+            "perceptions_genai": "Negative"
+        },
+        {
+            "image_id": "1khwH1VLqIsv2bR-fUnFPK7YgPJm0s4mX",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Vandalized barrel",
+            "perceptions_genai": "Graffiti"
+        },
+        {
+            "image_id": "163ihWL-5Hi1P_eV1VyYfS_MmxSuh46Qu",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Leaves and mushrooms",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "14YarRgeJW-JuI0ekia31EOViqI2yE1G0",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Celebration",
+            "perceptions_genai": "Happiness/Smiles"
+        },
+        {
+            "image_id": "1zs_8ZhkLleFEW9e3EhuZ92QAGJxseZm8",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "The ruins show an absence of color.",
+            "perceptions_genai": "Lack of colors"
+        },
+        {
+            "image_id": "1WhYpHWKIQmSeuk4mgbHbGtOF8T_Gj__3",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Sunset behind clouds",
+            "perceptions_genai": "Animals"
+        },
+        {
+            "image_id": "1XYVnFk_Bif6gyuhW5xaljrQEcVqsuPsf",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Bench in a courtyard",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1AWJOk6MkTAwSawq75_9mBmE-Zr0tGd-x",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Snowy roof on building",
+            "perceptions_genai": "Bad weather"
+        },
+        {
+            "image_id": "1RgEcbvEl6dSErQoD2XqM4yev1s4TQwrC",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Many wires and cables cluttered on the pole",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1fxm4S1p6lYoYYlrbWCny0fWRnOs3QUOE",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "A beautifully trimmed lawn",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "16DZ-Br14x9Sc_cta7TR2Bk4R0FGsXa76",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Abandoned small boat",
+            "perceptions_genai": "Bad weather"
+        },
+        {
+            "image_id": "12G0lWshfdmPvHwxtyG1lb0e-JJHvVhfA",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Graffiti on building wall",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1C1kmMA60hHWPBfZTIadGsNU3uU8094_h",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Bee on branch",
+            "perceptions_genai": "Animals"
+        },
+        {
+            "image_id": "1QajqoYVZsfBo8Bqz3PABDZ_3g8zzlitq",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "House looks nice and well maintained.",
+            "perceptions_genai": "Art/Architecture"
+        },
+        {
+            "image_id": "1I6RZ0odGMb0KgwpV4kIxD08L6Lu9Q3KL",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "A dirty and empty swimming pool",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1x3FCrNMGaNytGq0hBBlEOVVCTR2IJ0Ww",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Dark clouds, possible storm, urban setting",
+            "perceptions_genai": "Negative"
+        },
+        {
+            "image_id": "1pJ4yGYbISloYVn8N91LrNOOl4MWbdvDS",
+            "tentativa": 1,
+            "sentiment_number_genai": 2,
+            "sentiment_genai": "Positive",
+            "comments_genai": "Duck on stone over water",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "178u2Dl7xrfuYn_9Z_4FOPr4daR2_9VAj",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Dilapidated building with a figure on the window ledge",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "17S7cBjU-L7dT8ETPZS0W5AfJ21fQ30IM",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Modern architecture in a cityscape",
+            "perceptions_genai": "Art/Architecture"
+        },
+        {
+            "image_id": "1ERcmvU6CcNsF8Uy6O-9ToosiJ52iidjR",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "A dark building with no windows.",
+            "perceptions_genai": "Graffiti"
+        },
+        {
+            "image_id": "1I3ZMSD6cDrySR5FQNwqRJNjnsFUCUHvt",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Pink flowering trees in the sun",
+            "perceptions_genai": "Celebration"
+        },
+        {
+            "image_id": "1K2RdDBXIGDH0N8PDk8_f2irfx5eVUYBG",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "A bridge in a rural area.",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1UXp6VgwHfDtwhQYl8GrgB82nbYlBtL7B",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Dark and empty",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "1ijXLFVUpmqbBhlACprg0b9NpEoznSMxM",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "A view of the dark side of the moon",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1kjTzFXRsifD9m55paMGQbQHnm8OTKvrb",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Run down brick house",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "1RL3a1P0MAEe7b91QhSX-L6oBRP76YNZm",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "A small bird laying on the ground",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "12_J7UEaMgSUUyFQMxWiee-HbCmIiLCfc",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Long piers in the ocean",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1s3UN0YUbJZX5JBYhEu9_QGB-JnlIWZUU",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Stagnant water with algae growth",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "1n-MV59nyyw3uHDAwo3nrupmJ6gTXX1de",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Junkyard of dilapidated vehicles.",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1qVrRH0fI6pUvuvBrgRXixLqarYgPKakX",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Mural of smiling woman",
+            "perceptions_genai": "Positive and negative elements"
+        },
+        {
+            "image_id": "1hWxrKbIyX3uqQ16vqC68YHHc92bpAfLq",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Apartment buildings with trees and a river",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1BNYAPWqDmZoasACkhHfgHPC4lO0iOyr3",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Cloudy sky over city",
+            "perceptions_genai": "Bad weather"
+        },
+        {
+            "image_id": "1sFD9Xkvdsi-a5eoJKeppqd-SJGd9nyBy",
+            "tentativa": 1,
+            "sentiment_number_genai": 2,
+            "sentiment_genai": "Positive",
+            "comments_genai": "Colorful tulips in a garden.",
+            "perceptions_genai": "Celebration"
+        },
+        {
+            "image_id": "1FB-FdhHn5at3LOsN8xEc0uVvNuW9edyu",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Sunset over a town",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1XjKkqXtzSvTcVDcsXcAV9XIXR4KIn0rm",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "The image depicts a dilapidated doorway with broken bricks.",
+            "perceptions_genai": "Graffiti"
+        },
+        {
+            "image_id": "1_ir74qDGPb2G23bFhpJgL6Sbg_1jL103",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "A subway station platform",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "11Y6NRm75y9IWu7VK6iCVfKpmkA05Tn31",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Sentiment is neutral",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1vUjhE5GDbzNT3ZMiAESMYCKe9DkhBXyg",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "A serene country scene",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1-_ZBw8ef4DHEApr-2L1p9NpygDsDmxlo",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Lonely city street at night.",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1xBnJpQBEJhIlJxkLL02kMz5KOvjkFewC",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Rocks in a forest area",
+            "perceptions_genai": "Negative"
+        },
+        {
+            "image_id": "1rSTqWW3-aIqnaE2jwS_lWXzgZp9r0ria",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "The train is yellow.",
+            "perceptions_genai": "Colors"
+        },
+        {
+            "image_id": "1ETx7FLTw9BNbbtrvNN9TwkbLzFP7KJRD",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Dark clouds over dam",
+            "perceptions_genai": "Negative"
+        },
+        {
+            "image_id": "1tE7V5Ykzzd10f2PuZu3KO8utcgIXN2-W",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Empty building on riverbank",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "16xAziOixO_RV33SZ1DuOWXpQTqCZ1u4t",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Lots of used computer parts inside container",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "13sAHwIFiVruh1sTJWVnDkcjhnp16323z",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Small tree with one flower.",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "1ZB3puNtXZIBksomyTmJ9I83DxymkiAER",
+            "tentativa": 1,
+            "sentiment_number_genai": 2,
+            "sentiment_genai": "Positive",
+            "comments_genai": "Spring tree with blooming flowers",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1Goj0TG6hT8GVExnaaHAQxcQQOMTs3NY0",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "The bark is rough and has many flakes",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1cvuZfQAgMhMcbjzOKcfjNxpCi1Bv7fuN",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "An empty train station",
+            "perceptions_genai": "Negative"
+        },
+        {
+            "image_id": "1JiLGJLFH8nj9FW8xUwfpvVctRB4xjkNf",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Wet fallen leaf in water",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "1RI_ypC7NJy7nwJS2NlfKkUTwCljg8Zfm",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Empty building with blinds shut.",
+            "perceptions_genai": "Neutral"
+        },
+        {
+            "image_id": "1HgoqgDkKPjbMc0QPTpgMTJv-p6zC6STf",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "City skyline from above",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1J_N1JCBIq_-8hpUtma6HBEjzj-NJpsSW",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Gloomy sky over parking lot",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "10tcMVDBLvjEDzHff97j7sdwOe-7Zw7sX",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Cityscape with skyscrapers",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1A3nRdsSbHVpr4c8aAef-oRVTxPccN0X3",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Busy city street with traffic lights",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1xfY4EPMHD_NdSKNsBk4T2FIKweIXfXpb",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Cars parked on the side of street, city life.",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1T0LOhT1WTyAJtqh0ipZbSGUUs2jopgd0",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "A beautiful spring pathway.",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1ICC1Ps-j4RjhbQV20Af8twwPFbG50d7s",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Abandoned building",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "10Nqyg19H0ek0CITPWUpIrv_aAvPPfFp1",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "The building has several old air conditioning units.",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1c_X9TRmUVpcomIW0TlP9hhKLGVBTSG-1",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Tall trees lining the street, but the season appears to be fall or winter, as indicated by the color of the leaves.",
+            "perceptions_genai": "Introspective"
+        },
+        {
+            "image_id": "1fI8lQ9R6hKUv_Yqivteoy8Qm6OwnDzpT",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Empty and lonely elevator lobby",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "1Fim-7HONhrdEjgV9ZNZZ0ExM2-QrU9Qf",
+            "tentativa": 1,
+            "sentiment_number_genai": 2,
+            "sentiment_genai": "Positive",
+            "comments_genai": "People walking in an urban environment",
+            "perceptions_genai": "Leisure/Fun/Rest"
+        },
+        {
+            "image_id": "1Q06gBiVPUbVvMD-5v5Cc02crG-HFcTCL",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Empty subway tunnel",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1-7owmGdDJGsMmktKHlOgG1xFMmJNbkVR",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Car covered in ice and snow",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1dQgFLDnqHZO9Y6KsagmECVCuBQcAxMiS",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Sad flowers with no leaves",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "1-oSEt4ismP4XnWoMb4hBX6yk1RZPcV6S",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Sunset behind high-rise buildings",
+            "perceptions_genai": "Graffiti"
+        },
+        {
+            "image_id": "1e4Nyqtf-kU4S-2iQ_R7fIaaWTGfq7dfT",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "A dirty construction site with tools",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "15HyqlvfPxigwqMeyEKnHLigik8bfF_y3",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "An old wall with number 1 on it.",
+            "perceptions_genai": "Introspective"
+        },
+        {
+            "image_id": "1hbnMeMncR7tITw3p13ze5gNXa0sLvb5B",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Rainy day cycling",
+            "perceptions_genai": "Bad weather"
+        },
+        {
+            "image_id": "1T54oD-sXwJ3rqsxbziH2chfwtJYfSRi6",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Empty highway with overpass",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1QapaLpkhYu23cvIIHjtRZ_HA-PPaffL8",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Spring tree with budding green leaves",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1x0aFvjtNWP526Ijy-yVs5Gy1IZNJrDmC",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Debris/Destruction",
+            "perceptions_genai": "Graffiti"
+        },
+        {
+            "image_id": "1hyThbol-SV26Aot8nZRcbEBzmEYfVK9l",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Charming archway for a beach wedding",
+            "perceptions_genai": "Celebration"
+        },
+        {
+            "image_id": "11kW7VvW4WmAbfS_MXA2iVP3i59UE1xW8",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Narrow alleyway between old stone buildings",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1NMLAedIJzxF5Kw1QoIHmUZhUhVrCmmND",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Man dressed as Darth Vader",
+            "perceptions_genai": "Introspective"
+        },
+        {
+            "image_id": "1s5dfi8R_4N4ELN6gajLe77A42nRPyMT9",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "The image is neutral as it depicts an ongoing construction site.",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1nJZk93VDsj9W2YGQsO5zA9WE0Y9AmC0J",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Sand is brown and wet.",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "17nHEkkK7YCFh6v4TabFDygXwQ_IoPEzI",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Graffiti on concrete walls",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1IYsm-rULIKG9JwuJ5oGi7prvdS8m633f",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "A path in a park with bare trees",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "1DOXSElUbI4Q4Yh2p6sMcHL8nIf3Y9p8M",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Christmas lights on tree",
+            "perceptions_genai": "Celebration"
+        },
+        {
+            "image_id": "1gyrUieo0xa98btYdRWsrIVGANuktFcd-",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Empty street at noon",
+            "perceptions_genai": "Lack of colors"
+        },
+        {
+            "image_id": "1ui300aAZ8KDA637EydTt-3QvtF-nGRXn",
+            "tentativa": 1,
+            "sentiment_number_genai": 2,
+            "sentiment_genai": "Positive",
+            "comments_genai": "Artistic, modern, urban",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "16vl0AoFxd1h-yxISBxiEBwDJWeSSdKKd",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Scaffolding in train station",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1EIBAg1tH8c8kbr6mYtVjognL9lKzzacI",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Close up of tree bark",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1ni7s-bl-hHvMOisd239m1LvmiSPSdLp_",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Debris/Destruction",
+            "perceptions_genai": "Animals"
+        },
+        {
+            "image_id": "1kd3dePkymER-rnYiXVBhMl4Y_sGCPu5z",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Sentiment is neutral due to lack of clear sentiment.",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1aEqRTqX9pwRbnZbQzuTlXMSXbIVUp7Ux",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Sunset seen through trees",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1F--R-088-7SxK22XSgWDxLrCtwgjPqKt",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Wind energy power",
+            "perceptions_genai": "Positive"
+        },
+        {
+            "image_id": "1yIX5Ib0Ms10wetLwBLxVfdItlEeLZduy",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Dark dirty ventilator grate",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1Qz2Ka5ne-ykFEmfoSVLV8pGOZ1EidZeX",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Dark cabin in woods with night sky",
+            "perceptions_genai": "Nature"
+        }
+    ],
+    "agente_5": [
+        {
+            "image_id": "1JaDxH20E--xz3pZHkOfwMM6SnJo78uG7",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Dilapidated brick building",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "19556vCmGSZbwGnjJGJCCc2ZQwXPrHiZ8",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Quiet evening at a golf course",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1khwH1VLqIsv2bR-fUnFPK7YgPJm0s4mX",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Colorful art painted on a trash can",
+            "perceptions_genai": "Art/Architecture"
+        },
+        {
+            "image_id": "163ihWL-5Hi1P_eV1VyYfS_MmxSuh46Qu",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Mushrooms growing in dead leaves",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "14YarRgeJW-JuI0ekia31EOViqI2yE1G0",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "People protesting for change in a public square",
+            "perceptions_genai": "Celebration"
+        },
+        {
+            "image_id": "1zs_8ZhkLleFEW9e3EhuZ92QAGJxseZm8",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Ruins of an ancient structure",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1WhYpHWKIQmSeuk4mgbHbGtOF8T_Gj__3",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Dark storm clouds",
+            "perceptions_genai": "Bad weather"
+        },
+        {
+            "image_id": "1XYVnFk_Bif6gyuhW5xaljrQEcVqsuPsf",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "The bench is leaning and appears damaged.",
+            "perceptions_genai": "Graffiti"
+        },
+        {
+            "image_id": "1AWJOk6MkTAwSawq75_9mBmE-Zr0tGd-x",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Snow on roofs",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1RgEcbvEl6dSErQoD2XqM4yev1s4TQwrC",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Power pole with many wires and cameras",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1fxm4S1p6lYoYYlrbWCny0fWRnOs3QUOE",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "A well-maintained lawn.",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "16DZ-Br14x9Sc_cta7TR2Bk4R0FGsXa76",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Old boat in marshy area",
+            "perceptions_genai": "Introspective"
+        },
+        {
+            "image_id": "12G0lWshfdmPvHwxtyG1lb0e-JJHvVhfA",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Graffiti on building",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1C1kmMA60hHWPBfZTIadGsNU3uU8094_h",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Bee on tree",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1QajqoYVZsfBo8Bqz3PABDZ_3g8zzlitq",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "House with two stories, two windows visible",
+            "perceptions_genai": "Art/Architecture"
+        },
+        {
+            "image_id": "1I6RZ0odGMb0KgwpV4kIxD08L6Lu9Q3KL",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Empty swimming pool with stagnant water",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1x3FCrNMGaNytGq0hBBlEOVVCTR2IJ0Ww",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "The sky is cloudy and darkening",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1pJ4yGYbISloYVn8N91LrNOOl4MWbdvDS",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Calm and serene",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "178u2Dl7xrfuYn_9Z_4FOPr4daR2_9VAj",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "A dog sitting in a window",
+            "perceptions_genai": "Animals"
+        },
+        {
+            "image_id": "17S7cBjU-L7dT8ETPZS0W5AfJ21fQ30IM",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Tall buildings with ornate facades",
+            "perceptions_genai": "Architecture"
+        },
+        {
+            "image_id": "1ERcmvU6CcNsF8Uy6O-9ToosiJ52iidjR",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Dark, empty building",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1I3ZMSD6cDrySR5FQNwqRJNjnsFUCUHvt",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Pathway under flowering tree",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1K2RdDBXIGDH0N8PDk8_f2irfx5eVUYBG",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Overhead bridge with cross",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1UXp6VgwHfDtwhQYl8GrgB82nbYlBtL7B",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Dark hallway with reflections",
+            "perceptions_genai": "Introspective"
+        },
+        {
+            "image_id": "1ijXLFVUpmqbBhlACprg0b9NpEoznSMxM",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Mars rock with craters",
+            "perceptions_genai": "Negative"
+        },
+        {
+            "image_id": "1kjTzFXRsifD9m55paMGQbQHnm8OTKvrb",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Colorful old desert building with a small courtyard",
+            "perceptions_genai": "Art/Architecture"
+        },
+        {
+            "image_id": "1RL3a1P0MAEe7b91QhSX-L6oBRP76YNZm",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Urban decay and graffiti on concrete surface",
+            "perceptions_genai": "Graffiti"
+        },
+        {
+            "image_id": "12_J7UEaMgSUUyFQMxWiee-HbCmIiLCfc",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Dry and empty dock",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "1s3UN0YUbJZX5JBYhEu9_QGB-JnlIWZUU",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Frothy water of river",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1n-MV59nyyw3uHDAwo3nrupmJ6gTXX1de",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Parking lot filled with junk",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1qVrRH0fI6pUvuvBrgRXixLqarYgPKakX",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Graffiti on wall under bridge",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "1hWxrKbIyX3uqQ16vqC68YHHc92bpAfLq",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Overcast day, buildings near river",
+            "perceptions_genai": "Negative"
+        },
+        {
+            "image_id": "1BNYAPWqDmZoasACkhHfgHPC4lO0iOyr3",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Dark silhouette of cityscape against cloudy sky",
+            "perceptions_genai": "Introspective"
+        },
+        {
+            "image_id": "1sFD9Xkvdsi-a5eoJKeppqd-SJGd9nyBy",
+            "tentativa": 1,
+            "sentiment_number_genai": 2,
+            "sentiment_genai": "Positive",
+            "comments_genai": "A beautiful garden with colorful tulips",
+            "perceptions_genai": "Celebration"
+        },
+        {
+            "image_id": "1FB-FdhHn5at3LOsN8xEc0uVvNuW9edyu",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Sunset over city street",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1XjKkqXtzSvTcVDcsXcAV9XIXR4KIn0rm",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Broken down doorway with sun shining through",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1_ir74qDGPb2G23bFhpJgL6Sbg_1jL103",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Empty train platform at night.",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "11Y6NRm75y9IWu7VK6iCVfKpmkA05Tn31",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "He is operating a yellow construction vehicle",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "1vUjhE5GDbzNT3ZMiAESMYCKe9DkhBXyg",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Sad forest scene with no leaves",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1-_ZBw8ef4DHEApr-2L1p9NpygDsDmxlo",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Night view of a covered walkway at a train station",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1xBnJpQBEJhIlJxkLL02kMz5KOvjkFewC",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Nature scene with rocks and moss",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1rSTqWW3-aIqnaE2jwS_lWXzgZp9r0ria",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "The image is neutral, it appears to be a train station with no specific emotion conveyed.",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1ETx7FLTw9BNbbtrvNN9TwkbLzFP7KJRD",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Hydroelectric dam in mountainous terrain",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1tE7V5Ykzzd10f2PuZu3KO8utcgIXN2-W",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Rusty industrial building on side of river",
+            "perceptions_genai": "Industrial"
+        },
+        {
+            "image_id": "16xAziOixO_RV33SZ1DuOWXpQTqCZ1u4t",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Pile of old electronics in dumpster",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "13sAHwIFiVruh1sTJWVnDkcjhnp16323z",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Dead tree with no leaves",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "1ZB3puNtXZIBksomyTmJ9I83DxymkiAER",
+            "tentativa": 1,
+            "sentiment_number_genai": 2,
+            "sentiment_genai": "Positive",
+            "comments_genai": "Nature at its best",
+            "perceptions_genai": "Leisure/Fun/Rest"
+        },
+        {
+            "image_id": "1Goj0TG6hT8GVExnaaHAQxcQQOMTs3NY0",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Rusty tree bark with insects",
+            "perceptions_genai": "Negative"
+        },
+        {
+            "image_id": "1cvuZfQAgMhMcbjzOKcfjNxpCi1Bv7fuN",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Train station with two trains",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1JiLGJLFH8nj9FW8xUwfpvVctRB4xjkNf",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Water drops on leaf",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1RI_ypC7NJy7nwJS2NlfKkUTwCljg8Zfm",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Dilapidated building with broken windows and shutters",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1HgoqgDkKPjbMc0QPTpgMTJv-p6zC6STf",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Chicago in the fog",
+            "perceptions_genai": "Confusion"
+        },
+        {
+            "image_id": "1J_N1JCBIq_-8hpUtma6HBEjzj-NJpsSW",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Dark storm clouds loom over a city street with parked cars",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "10tcMVDBLvjEDzHff97j7sdwOe-7Zw7sX",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Tall buildings in distance",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1A3nRdsSbHVpr4c8aAef-oRVTxPccN0X3",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Mixed urban scene with buildings and a street",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1xfY4EPMHD_NdSKNsBk4T2FIKweIXfXpb",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "An empty city street with buildings",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1T0LOhT1WTyAJtqh0ipZbSGUUs2jopgd0",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Stroll through city park in springtime",
+            "perceptions_genai": "Introspective"
+        },
+        {
+            "image_id": "1ICC1Ps-j4RjhbQV20Af8twwPFbG50d7s",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Industrial building with no windows",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "10Nqyg19H0ek0CITPWUpIrv_aAvPPfFp1",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "An old brick building with a broken wall and several air conditioning units. No people are visible.",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "1c_X9TRmUVpcomIW0TlP9hhKLGVBTSG-1",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "A clear road with trees and hills in the distance.",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1fI8lQ9R6hKUv_Yqivteoy8Qm6OwnDzpT",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Empty hallway of offices",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "1Fim-7HONhrdEjgV9ZNZZ0ExM2-QrU9Qf",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Busy city street with pedestrians and buildings",
+            "perceptions_genai": "Happiness/Smiles"
+        },
+        {
+            "image_id": "1Q06gBiVPUbVvMD-5v5Cc02crG-HFcTCL",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "A dark tunnel with no visible activity",
+            "perceptions_genai": "Introspective"
+        },
+        {
+            "image_id": "1-7owmGdDJGsMmktKHlOgG1xFMmJNbkVR",
+            "tentativa": 1,
+            "sentiment_number_genai": 2,
+            "sentiment_genai": "Positive",
+            "comments_genai": "Snow covered car in parking lot",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1dQgFLDnqHZO9Y6KsagmECVCuBQcAxMiS",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Pink blossom trees in park",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1-oSEt4ismP4XnWoMb4hBX6yk1RZPcV6S",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Sunset with buildings in the background",
+            "perceptions_genai": "Introspective"
+        },
+        {
+            "image_id": "1e4Nyqtf-kU4S-2iQ_R7fIaaWTGfq7dfT",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Sawdust and tools on the ground after building project.",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "15HyqlvfPxigwqMeyEKnHLigik8bfF_y3",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Everyday image",
+            "perceptions_genai": "Introspective"
+        },
+        {
+            "image_id": "1hbnMeMncR7tITw3p13ze5gNXa0sLvb5B",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Dark, rainy day with cyclists",
+            "perceptions_genai": "Low resolution/quality"
+        },
+        {
+            "image_id": "1T54oD-sXwJ3rqsxbziH2chfwtJYfSRi6",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Empty highway in front of apartment buildings",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "1QapaLpkhYu23cvIIHjtRZ_HA-PPaffL8",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Barren tree in winter",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1x0aFvjtNWP526Ijy-yVs5Gy1IZNJrDmC",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Old abandoned wall with grass and weeds",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1hyThbol-SV26Aot8nZRcbEBzmEYfVK9l",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Nice setting for a wedding",
+            "perceptions_genai": "Celebration"
+        },
+        {
+            "image_id": "11kW7VvW4WmAbfS_MXA2iVP3i59UE1xW8",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Dilapidated building with closed doors",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1NMLAedIJzxF5Kw1QoIHmUZhUhVrCmmND",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Person dressed as Darth Vader in front of fence",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1s5dfi8R_4N4ELN6gajLe77A42nRPyMT9",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Building under construction with crane",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1nJZk93VDsj9W2YGQsO5zA9WE0Y9AmC0J",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Beach covered in sand",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "17nHEkkK7YCFh6v4TabFDygXwQ_IoPEzI",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Streets lined with buildings",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1IYsm-rULIKG9JwuJ5oGi7prvdS8m633f",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Pretty tree-lined park path.",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1DOXSElUbI4Q4Yh2p6sMcHL8nIf3Y9p8M",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Outdoor decorations around tree",
+            "perceptions_genai": "Celebration"
+        },
+        {
+            "image_id": "1gyrUieo0xa98btYdRWsrIVGANuktFcd-",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Empty street with shadows of palm trees",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1ui300aAZ8KDA637EydTt-3QvtF-nGRXn",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Nature elements",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "16vl0AoFxd1h-yxISBxiEBwDJWeSSdKKd",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Construction on tracks",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1EIBAg1tH8c8kbr6mYtVjognL9lKzzacI",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Trunk of tree with blue markings",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "1ni7s-bl-hHvMOisd239m1LvmiSPSdLp_",
+            "tentativa": 1,
+            "sentiment_number_genai": -2,
+            "sentiment_genai": "Negative",
+            "comments_genai": "Abandoned junk with weeds",
+            "perceptions_genai": "Debris/Destruction"
+        },
+        {
+            "image_id": "1kd3dePkymER-rnYiXVBhMl4Y_sGCPu5z",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "Calm residential street",
+            "perceptions_genai": "Leisure/Fun/Rest"
+        },
+        {
+            "image_id": "1aEqRTqX9pwRbnZbQzuTlXMSXbIVUp7Ux",
+            "tentativa": 1,
+            "sentiment_number_genai": 1,
+            "sentiment_genai": "SlightlyPositive",
+            "comments_genai": "A sunset over a suburban neighborhood",
+            "perceptions_genai": "Nature"
+        },
+        {
+            "image_id": "1F--R-088-7SxK22XSgWDxLrCtwgjPqKt",
+            "tentativa": 1,
+            "sentiment_number_genai": -1,
+            "sentiment_genai": "SlightlyNegative",
+            "comments_genai": "Dark day, dark windmill",
+            "perceptions_genai": "Lack of maintenance"
+        },
+        {
+            "image_id": "1yIX5Ib0Ms10wetLwBLxVfdItlEeLZduy",
+            "tentativa": 1,
+            "sentiment_number_genai": 0,
+            "sentiment_genai": "Neutral",
+            "comments_genai": "Steel grate in a drainage cover.",
+            "perceptions_genai": "Everyday image"
+        },
+        {
+            "image_id": "1Qz2Ka5ne-ykFEmfoSVLV8pGOZ1EidZeX",
+            "tentativa": 1,
+            "sentiment_number_genai": 2,
+            "sentiment_genai": "Positive",
+            "comments_genai": "Wooden cabin in a vibrant autumn forest",
+            "perceptions_genai": "Nature"
+        }
+    ]
+}
